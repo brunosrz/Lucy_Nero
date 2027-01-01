@@ -30,8 +30,8 @@ são referências de desenvolvimento, não arte final aprovada.
 - [Turnaround de Lucy e Nero](assets/little-garden-turnaround-1.jpg): vistas, expressões, roupas e
   formas animais.
 - [Turnaround limpo de Lucy](assets/little-garden-lucy-turnaround-limpo.png): quatro vistas de Lucy,
-  sem texto ou fundo, geradas a partir da referência de _Little Garden_; proposta visual para revisão,
-  ainda não aprovada como arte final.
+  sem texto ou fundo, geradas a partir da referência de _Little Garden_; proposta visual para
+  revisão, ainda não aprovada como arte final.
 - [Lucy — vista frontal única](assets/little-garden-lucy-frente.png): recorte de corpo inteiro da
   vista frontal, sem as demais vistas do turnaround.
 - [Sprites e perspectivas de gameplay](assets/little-garden-turnaround-2.jpg): referências para
