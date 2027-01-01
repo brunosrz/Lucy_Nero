@@ -65,6 +65,7 @@ repos:
         name: Prettier
         entry: prettier --write
         language: node
+        language_version: 22.14.0
         additional_dependencies: [prettier@3.9.5]
         types_or: [markdown, json, yaml, javascript, ts, tsx, css]
   - repo: https://github.com/rhysd/actionlint
